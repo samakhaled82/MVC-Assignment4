@@ -1,0 +1,45 @@
+                                                session 1 (MVS)
+*NOTE:
+1)in the appsettings we excute the general first then spacifc enviroment (put if the ENV"spacifc enviroment" is override on any thing from general th ENV will win)
+ther is 5 stages the winner of all is the ( commend line)!!!!!!!!!  دي لو عايزه اضبط حاجه في الابلكيشن بستخدم واحده من الخمسه 
+
+============================
+2)what is the meaning of (rezor page)
+page HTML + C# الاتنين مع بعض 
+
+============================
+3)what is the shared folder in vs?
+pages contain all the shared data between the pages
+
+=============================
+4)if their any action(method) i will not use it now in browser what will we do?
+i will make it privte not puplic
+-if i want to use it in anthor class but i will not use it in broswer keep it puplic but i will write above it (NonAction)
+
+=============================
+5)lo ana mr7tsh ktbt asm el method we ktbt asm el controller bs sa3tha herg3 el defult 2ly hea (Index)
+
+=============================
+6)what is the HTTPContext?
+single opreation for the request and response in the same opreation
+
+============================
+7)what is the routing?
+is the process decides which controller will excute and which action inside the controller  will handel HTTP request based on th URL
+& it's check if the URL match any (routing table)battern exist in my system or not 
+
+
+
+---------------------------------------------------------------------------------------
+*interview questions:
+1) MapStaticFile  VS MapStaticAssets
+MapStaticFile=> this only view the public codes(WWWRoot)
+MapStaticAssets=> view the puplic & privte codes(any data)
+
+============================
+2)app.Use  VS app.Run  VS app.Map
+app.Use=> i make a specific work then passing it to the next step
+app.Run =>the end of the pipline the last thing can execute nothing after this
+app.Map=>(another path) if i want to check something it will go to another pipline but at the end it will back to the same pipline 
+
+============================

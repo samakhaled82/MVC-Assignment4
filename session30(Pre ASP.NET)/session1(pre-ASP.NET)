@@ -1,0 +1,35 @@
+                            seesion "1" (Pre ASP.NET)
+
+*interview questions :
+1)what the meaning of HTTPS is stateless  ?
+statless=> it's mean th server doesn't remamber the past requests from the clint every reqest is indpendent ther is no storge to the all requests
+
+=============================
+2) is the port incloudes one resourse?
+no , it incloudes many resources
+
+============================
+3) is the virsion of the HTTPS ( request massage)is not match (diffreant) from (response massage)?
+no, It is impossible must be same version
+
+===========================
+4)what's the meaning of idempotent?
+if you sent 10 times the result dosen't change
+
+============================
+5)put(Ubdate in all date)if we change 1 field the athor fields will be agnore it and the data will delated
+
+===========================
+6)what is the problem the Kestrel solved in the old version ?
+in the old version we use window only the kestrel solve it this problem and we can use window,linqs and so on
+
+===========================
+7)what is the out process model the way which is appliction run?
+the reverse proxy act as external web server in front of internal web server (kestrel)
+
+
+----------------------------------------------------------------------
+*note:
+1)server-side  VS client-side 
+server-side=>backend + fronend in the same project
+client-side=>backend onlyyyy

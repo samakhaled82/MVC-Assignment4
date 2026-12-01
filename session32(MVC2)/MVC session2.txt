@@ -1,0 +1,29 @@
+                                    session2 MVC
+
+*Note:
+1) what the meaning of model bindder?
+ba5od el data mn el request a7dha azay fi el bindder y3ny( paramter el function htdor azay tgeb its value mn el request data)
+
+========================
+2)what the meaning of ModelState?
+bulit in propety ,the statue 2ly gaya mn el request 3shan t match el paramter 3ndy
+
+========================
+3)if we have a class you don't want to represent as a table and you didn't write a Dbset ,if you configre it ,automaticly will represent as a table even you didn't write the Dbset
+what will we do in this case?
+we will return it to Genaric(in case configration)
+
+========================
+4)what the meaning of TagHelper?
+it's help us in all links and bottoms instead of href to elemintes for any spelling mistackes
+
+
+------------------------------------------------------
+*interview quesions:
+1)what is the differance between modal (small) and Model(capital)?
+modal (m small)=>for model baindding  بتحدد الفيو بتتعامل مع داتاا نوع ايه 
+Model(M capital)=> ماسكه الداتا الفعليه 
+
+=======================
+2)Do the browser understand anything unless html ,css and js?
+no

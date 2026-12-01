@@ -1,0 +1,12 @@
+                               session3(MVC)   
+     (the whole session is very important all of th slides is Intervieew Questions)  
+
+*interview Questions:
+1)which one will created first (object class implement interface or plan controller)?
+object class implement interface is created first   
+
+=====================
+2)the diff between ViewData and ViewBag ?
+the both are use to send extra data between controller and view     
+ViewData=>is dictionery (key and value)
+ViewBag=>Dynamic resolver at run time , no explict casting
