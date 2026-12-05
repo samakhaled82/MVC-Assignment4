@@ -15,7 +15,7 @@
         public int PlanId { get; set; }
 
         //[NotMapped]
-        public string Status => StartDate > DateTime.Now ? "UpComing" : EndDate > DateTime.Now ? "Active" : "Expaird";
+        public string Status => StartDate > DateTime.UtcNow ? "UpComing" : EndDate > DateTime.UtcNow ? "Active" : "Expaird";
 
     }
 }

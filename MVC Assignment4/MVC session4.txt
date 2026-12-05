@@ -1,0 +1,6 @@
+ 			   MVC session(4)
+
+*interview Questions:
+1)data Acsess layer => Repository+dbcontext (مسئوله عن الداتا بيز)
+Presntation layer =>controller+view (بيستقبل داتا جايه من ريكوست او جايه من ريسبونس)
+service => between data Acsess layer and Presntation layer
